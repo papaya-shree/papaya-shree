@@ -8,34 +8,38 @@
 
 # Pragya Shree
 
-**Artificial Intelligence & Data Engineering Student**  
-IIIT Kota · 2025–2029
+**AI & Data Engineering Student** · IIIT Kota
 
-[GitHub](https://github.com/pragya-shree) · [LinkedIn](https://linkedin.com/in/pragyashree1667/)
+<details open>
+<summary><b>A little introduction</b></summary>
+<br/>
+
+An undergraduate student curious about the intersection of **machine learning, intelligent systems, and software engineering**.
+
+I enjoy exploring unfamiliar concepts, experimenting with ideas, and learning by building. Always interested in understanding not just how something works, but why.
+
+</details>
 
 ---
 
-### About
-
-Hi, I'm Pragya — an undergraduate student exploring the intersection of **machine learning, intelligent systems, and software engineering**.
-
-I enjoy understanding how things work, experimenting with new ideas, and learning by building. I'm particularly interested in turning complex concepts into practical, meaningful solutions.
-
 ### Currently exploring
 
-- Machine learning and practical AI applications
-- Deep learning and neural networks
-- Retrieval systems, RAG and language-model workflows
+- Machine learning & deep learning
+- NLP, retrieval systems & RAG
 - Software engineering and full-stack development
 
-### Technical interests
+### My tech space
 
-`Python` · `C++` · `Machine Learning` · `Deep Learning` · `NLP` · `RAG` · `React` · `FastAPI`
+`Python` · `C++` · `Machine Learning` · `Deep Learning` · `NLP` · `React` · `FastAPI`
 
 ---
 
 <div align="center">
 
-*Curious by nature. Always learning, always evolving.*
+### A little more about my corner of the internet
+
+*Somewhere between curiosity and creation.*
+
+[GitHub](https://github.com/pragya-shree) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/pragyashree1667/)
 
 </div>
