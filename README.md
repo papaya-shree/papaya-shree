@@ -10,36 +10,28 @@
 
 **AI & Data Engineering Student** · IIIT Kota
 
-<details open>
-<summary><b>A little introduction</b></summary>
-<br/>
+### About me
 
-An undergraduate student curious about the intersection of **machine learning, intelligent systems, and software engineering**.
+Hi! I'm Pragya, an undergraduate student interested in **machine learning, intelligent systems, and software development**. I enjoy learning new technologies, solving problems, and building things along the way.
 
-I enjoy exploring unfamiliar concepts, experimenting with ideas, and learning by building. Always interested in understanding not just how something works, but why.
+### Languages & Technologies
 
-</details>
+`Python` · `C++` · `Java` · `SQL` · `JavaScript` · `React` · `FastAPI` · `Machine Learning`
 
----
+### Find me around the web
 
-### Currently exploring
+<div align="left">
 
-- Machine learning & deep learning
-- NLP, retrieval systems & RAG
-- Software engineering and full-stack development
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/pragya-shree)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/pragyashree1667/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/Pragya__shree/)
 
-### My tech space
-
-`Python` · `C++` · `Machine Learning` · `Deep Learning` · `NLP` · `React` · `FastAPI`
+</div>
 
 ---
 
 <div align="center">
 
-### A little more about my corner of the internet
-
-*Somewhere between curiosity and creation.*
-
-[GitHub](https://github.com/pragya-shree) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/pragyashree1667/)
+*Curiosity keeps me going.*
 
 </div>
