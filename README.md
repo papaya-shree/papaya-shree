@@ -2,54 +2,40 @@
 
 <img src="original-banner.gif" alt="Animated banner" width="100%" />
 
+</div>
+
 <br/>
 
 # Pragya Shree
 
-*Artificial Intelligence & Data Engineering Student*
+**Artificial Intelligence & Data Engineering Student**  
+IIIT Kota · 2025–2029
 
-IIIT Kota · Class of 2029
-
-[GitHub](https://github.com/pragya-shree) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/pragyashree1667/)
-
-</div>
+[GitHub](https://github.com/pragya-shree) · [LinkedIn](https://linkedin.com/in/pragyashree1667/)
 
 ---
 
-### A little about me
+### About
 
-Hi, I'm Pragya — an undergraduate student interested in the intersection of **machine learning, intelligent systems, and software engineering**.
+Hi, I'm Pragya — an undergraduate student exploring the intersection of **machine learning, intelligent systems, and software engineering**.
 
-I enjoy exploring how things work, experimenting with ideas, and turning what I learn into projects that people can actually use.
+I enjoy understanding how things work, experimenting with new ideas, and learning by building. I'm particularly interested in turning complex concepts into practical, meaningful solutions.
 
-### Currently curious about
+### Currently exploring
 
 - Machine learning and practical AI applications
+- Deep learning and neural networks
 - Retrieval systems, RAG and language-model workflows
-- Building thoughtful, usable software
+- Software engineering and full-stack development
 
-### Things I've been building
+### Technical interests
 
-**[CommitIt](https://github.com/pragya-shree/commitit)**  
-An AI-powered assistant for understanding and working with GitHub repositories.
-
-**[RAG From Scratch](https://github.com/pragya-shree/rag-from-scratch)**  
-A document question-answering pipeline combining semantic search, keyword retrieval, reranking and local LLM generation.
-
-**[Jaadoo](https://jaadoo.onrender.com)**  
-An experimental conversational experience — *An Alien's First Encounter with Earth.*
-
-**Andaaz Se**  
-An ongoing project exploring ways to preserve family recipes through multilingual, spoken interactions.
-
-### My toolkit
-
-`Python` &nbsp; `Machine Learning` &nbsp; `NLP` &nbsp; `RAG` &nbsp; `React` &nbsp; `FastAPI`
+`Python` · `C++` · `Machine Learning` · `Deep Learning` · `NLP` · `RAG` · `React` · `FastAPI`
 
 ---
 
 <div align="center">
 
-*Curious by nature. Building as I learn.*
+*Curious by nature. Always learning, always evolving.*
 
 </div>
