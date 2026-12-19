@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/original-banner.gif" alt="Animated banner" width="100%" />
+<img src="original-banner.gif" alt="Animated banner" width="100%" />
 
 # Pragya Shree
 
