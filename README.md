@@ -1,41 +1,55 @@
-<div align="center">
+ <div align="center">
 
 <img src="original-banner.gif" alt="Animated banner" width="100%" />
 
+<br/>
+
 # Pragya Shree
 
-**B.Tech · Artificial Intelligence and Data Engineering**  
-Indian Institute of Information Technology, Kota · 2025–2029
+*Artificial Intelligence & Data Engineering Student*
 
-[GitHub](https://github.com/pragya-shree) · [LinkedIn](https://linkedin.com/in/pragyashree1667/)
+IIIT Kota · Class of 2029
+
+[GitHub](https://github.com/pragya-shree) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/pragyashree1667/)
 
 </div>
 
 ---
 
-Hi, I'm Pragya — an undergraduate student exploring the space between **machine learning and full-stack software**. I like turning curious ideas into working projects, learning by building, and understanding how the pieces fit together.
+### A little about me
 
-### Currently exploring
+Hi, I'm Pragya — an undergraduate student interested in the intersection of **machine learning, intelligent systems, and software engineering**.
+
+I enjoy exploring how things work, experimenting with ideas, and turning what I learn into projects that people can actually use.
+
+### Currently curious about
 
 - Machine learning and practical AI applications
-- Retrieval-augmented generation and language-model workflows
-- Building thoughtful, usable web applications
+- Retrieval systems, RAG and language-model workflows
+- Building thoughtful, usable software
 
-### A few things I've been building
+### Things I've been building
 
-- **[CommitIt](https://github.com/pragya-shree/commitit)** — An AI-powered assistant for GitHub repositories.
-- **[RAG From Scratch](https://github.com/pragya-shree/rag-from-scratch)** — A document question-answering project using a retrieval pipeline with semantic and keyword search, reranking, and local LLM generation.
-- **[Jaadoo](https://jaadoo.onrender.com)** — A conversational project built around the idea *“An Alien's First Encounter with Earth.”*
-- **Andaaz Se** — An ongoing project associated with AWS WinterHack, focused on preserving family recipes through multilingual, spoken interactions. The project is still in progress.
+**[CommitIt](https://github.com/pragya-shree/commitit)**  
+An AI-powered assistant for understanding and working with GitHub repositories.
 
-### Tools I work with
+**[RAG From Scratch](https://github.com/pragya-shree/rag-from-scratch)**  
+A document question-answering pipeline combining semantic search, keyword retrieval, reranking and local LLM generation.
 
-`Python` · `Machine Learning` · `NLP / RAG` · `React` · `Full-stack development`
+**[Jaadoo](https://jaadoo.onrender.com)**  
+An experimental conversational experience — *An Alien's First Encounter with Earth.*
+
+**Andaaz Se**  
+An ongoing project exploring ways to preserve family recipes through multilingual, spoken interactions.
+
+### My toolkit
+
+`Python` &nbsp; `Machine Learning` &nbsp; `NLP` &nbsp; `RAG` &nbsp; `React` &nbsp; `FastAPI`
 
 ---
 
 <div align="center">
 
-*Always learning, usually building something.*
+*Curious by nature. Building as I learn.*
 
 </div>
