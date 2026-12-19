@@ -1,75 +1,41 @@
- <div align="center">
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:171421,50:302447,100:6554A4&height=190&section=header&text=Pragya%20Shree&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Building%20ideas%20into%20reality.&descAlignY=60&descSize=16" width="100%" />
+<img src="assets/original-banner.gif" alt="Animated banner" width="100%" />
 
-### AI & Data Engineering Student @ IIIT Kota
+# Pragya Shree
 
-*Software Development · Applied AI · Problem Solving*
+**B.Tech · Artificial Intelligence and Data Engineering**  
+Indian Institute of Information Technology, Kota · 2025–2029
 
-[LinkedIn](https://www.linkedin.com/in/pragyashree1667/) · [GitHub](https://github.com/pragya-shree) · [LeetCode](https://leetcode.com/u/Pragya__shree/)
+[GitHub](https://github.com/pragya-shree) · [LinkedIn](https://linkedin.com/in/pragyashree1667/)
 
 </div>
 
 ---
 
-## About Me
+Hi, I'm Pragya — an undergraduate student exploring the space between **machine learning and full-stack software**. I like turning curious ideas into working projects, learning by building, and understanding how the pieces fit together.
 
-- 🎓 B.Tech in Artificial Intelligence & Data Engineering at IIIT Kota (2025–2029).
-- 💻 Interested in Software Engineering, Backend Development and Applied AI.
-- 🧠 Solving Data Structures & Algorithms problems.
-- 🚀 Building full-stack applications and AI-powered products.
+### Currently exploring
 
-## Tech Stack
+- Machine learning and practical AI applications
+- Retrieval-augmented generation and language-model workflows
+- Building thoughtful, usable web applications
 
-**Languages**
+### A few things I've been building
 
-<img src="https://skillicons.dev/icons?i=cpp,python,js,ts" />
+- **[CommitIt](https://github.com/pragya-shree/commitit)** — An AI-powered assistant for GitHub repositories.
+- **[RAG From Scratch](https://github.com/pragya-shree/rag-from-scratch)** — A document question-answering project using a retrieval pipeline with semantic and keyword search, reranking, and local LLM generation.
+- **[Jaadoo](https://jaadoo.onrender.com)** — A conversational project built around the idea *“An Alien's First Encounter with Earth.”*
+- **Andaaz Se** — An ongoing project associated with AWS WinterHack, focused on preserving family recipes through multilingual, spoken interactions. The project is still in progress.
 
-**Frontend & Backend**
+### Tools I work with
 
-<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,fastapi,nodejs" />
-
-**Databases & Tools**
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,git,github,vscode,linux" />
-
-**AI & Data:** NumPy · Pandas · Scikit-learn · Streamlit · Google Gemini
+`Python` · `Machine Learning` · `NLP / RAG` · `React` · `Full-stack development`
 
 ---
-
-## Featured Projects
-
-| Project | Description |
-|---|---|
-| [CommitIt](https://github.com/pragya-shree/commitit) | AI-powered GitHub repository assistant. |
-| Andaaz Se | Multilingual family recipe preservation platform. |
-| Jaadoo | AI conversational experience about an alien discovering Earth. |
-| Autonomous ML Experimenter | Automated machine learning experimentation. |
-
----
-
-## Achievements
-
-- 🏆 Flipkart GRiD 8.0 — Semifinalist.
-- 💡 ICPC Algo Queen — Integrity score: 84.
-- ⚡ 200+ DSA problems solved.
-
----
-
-## GitHub Statistics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=pragya-shree&show_icons=true&hide_border=true&bg_color=0D1117&title_color=B9A3E8&icon_color=9B87CF&text_color=C9D1D9" height="165" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pragya-shree&layout=compact&hide_border=true&bg_color=0D1117&title_color=B9A3E8&text_color=C9D1D9" height="165" />
-
-</div>
-
-<div align="center">
-
-*Always learning. Always building.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6554A4,50:302447,100:171421&height=100&section=footer" width="100%" />
+*Always learning, usually building something.*
 
 </div>
