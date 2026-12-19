@@ -31,6 +31,11 @@ Hi! I'm Pragya, an undergraduate student interested in **machine learning, intel
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=A45D43&center=true&vCenter=true&width=435&lines=Always+curious.;Always+learning.;Always+building." />
 </div>
+<div align="center">
+  <marquee behavior="alternate" scrollamount="3">
+    ✦ Learning something new · Building something meaningful · Repeating ✦
+  </marquee>
+</div>
 
 ---
 
